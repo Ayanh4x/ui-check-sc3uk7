@@ -1,0 +1,1 @@
+{"seq": 1, "cmds": [["eval", "navigator.userAgent"], ["eval", "Object.defineProperty(navigator,\"userAgent\",{get:()=>\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36\"}); \"ua-set\""], ["goto", "https://www.namesilo.com/sign-up"], ["sleep", 8]]}

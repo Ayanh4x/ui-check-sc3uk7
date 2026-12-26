@@ -1,7 +1,7 @@
 {
  "url": "https://www.namesilo.com/sign-up",
  "title": "Sign Up",
- "text": "✨ We redesigned the whole site. Faster, cleaner, and built for you.\nTry New Design\nSupport\nDomains\nHosting\nSecurity\nEmail\nOther Services\nAbout Us\nLog In\nSign Up\nNew to NameSilo?\nCreate Your NameSilo Account\nEmail can contain letters (a-z, A-Z), numbers (0-9), underscores (_), periods (.), plus signs (+)\nEmail cannot start or end with special characters\nEmail cannot contain consecutive identical special characters\nEmail must be 1-64 symbols\n8 - 64 characters\nAt least: 1 uppercase, 1 lowercase, 1 digit\nAt least one symbol: ~\"`'!?@#$%^&*()-+=_{}[]\\|/:;/<>,.\nBy clicking \"Create Account\" you agree to the terms and conditions of the following: Universal Terms of Service and Privacy Policy\nCreate Account\nSign Up with Google\nSign Up with Facebook\nFewer than 10 registrars worldwide manage over 6 million active domains, and we are proud to be part of this exclusive group.\nSHOPPING\nLoyalty Program\nDomains\nTransfer a Domain\nMarketplace\nPricing\nACCOUNT\nCreate Account\nLogin\nSUPPORT\nSupport Catalog\nContact Us\nRDAP Disclosure Request Form\nWHOIS\nLive Chat\nBLOG\nINVESTORS\n©2009-2026 NameSilo, LLC · All Rights Reserved.\nShopping Cart\nYour cart is empty.\nStart Shopping\nWe value your privacy\nWe use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies.\nCustomize\nAccept All\nAccept Necessary\nYour new, faster website is here.\n\nWe rebuilt the whole site around you. Easier navigation, pages that get to the point, and checkout in fewer clicks. Try it now, switch back whenever you like.\n\nMaybe later\nTry new design",
+ "text": "✨ We redesigned the whole site. Faster, cleaner, and built for you.\nTry New Design\nSupport\nDomains\nHosting\nSecurity\nEmail\nOther Services\nAbout Us\nLog In\nSign Up\nNew to NameSilo?\nCreate Your NameSilo Account\nEmail can contain letters (a-z, A-Z), numbers (0-9), underscores (_), periods (.), plus signs (+)\nEmail cannot start or end with special characters\nEmail cannot contain consecutive identical special characters\nEmail must be 1-64 symbols\n8 - 64 characters\nAt least: 1 uppercase, 1 lowercase, 1 digit\nAt least one symbol: ~\"`'!?@#$%^&*()-+=_{}[]\\|/:;/<>,.\nBy clicking \"Create Account\" you agree to the terms and conditions of the following: Universal Terms of Service and Privacy Policy\nCreate Account\nSign Up with Google\nSign Up with Facebook\nFewer than 10 registrars worldwide manage over 6 million active domains, and we are proud to be part of this exclusive group.\nSHOPPING\nLoyalty Program\nDomains\nTransfer a Domain\nMarketplace\nPricing\nACCOUNT\nCreate Account\nLogin\nSUPPORT\nSupport Catalog\nContact Us\nRDAP Disclosure Request Form\nWHOIS\nLive Chat\nBLOG\nINVESTORS\n©2009-2026 NameSilo, LLC · All Rights Reserved.\nShopping Cart\nYour cart is empty.\nStart Shopping\nSEARCH DOMAIN\nDomains\nHosting\nSecurity\nEmail\nOther Services\nAbout Us\nWe value your privacy\nWe use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies.\nCustomize\nAccept All\nAccept Necessary\nYour new, faster website is here.\n\nWe rebuilt the whole site around you. Easier navigation, pages that get to the point, and checkout in fewer clicks. Try it now, switch back whenever you like.\n\nMaybe later\nTry new design",
  "inputs": [
   {
    "tag": "BUTTON",
@@ -12,7 +12,7 @@
    "txt": "Try New Design",
    "r": [
     875,
-    15,
+    -497,
     168,
     32
    ]
@@ -26,7 +26,7 @@
    "txt": "",
    "r": [
     976,
-    77,
+    -435,
     176,
     32
    ]
@@ -40,7 +40,7 @@
    "txt": "",
    "r": [
     1124,
-    84,
+    -428,
     18,
     18
    ]
@@ -54,7 +54,7 @@
    "txt": "",
    "r": [
     1160,
-    82,
+    -430,
     38,
     22
    ]
@@ -68,7 +68,7 @@
    "txt": "",
    "r": [
     1206,
-    81,
+    -431,
     24,
     24
    ]
@@ -79,10 +79,10 @@
    "name": "username",
    "id": "",
    "ph": "Username",
-   "txt": "",
+   "txt": "weilin2026",
    "r": [
     408,
-    459,
+    -53,
     536,
     40
    ]
@@ -93,10 +93,10 @@
    "name": "email",
    "id": "",
    "ph": "Email",
-   "txt": "",
+   "txt": "x8u6udqqe2@ooynib.com",
    "r": [
     408,
-    511,
+    -1,
     536,
     40
    ]
@@ -107,10 +107,10 @@
    "name": "password",
    "id": "",
    "ph": "Password",
-   "txt": "",
+   "txt": "Ns7pQ2xLm9#Kd4sR",
    "r": [
     408,
-    709,
+    197,
     536,
     40
    ]
@@ -124,7 +124,7 @@
    "txt": "",
    "r": [
     910,
-    716,
+    204,
     26,
     26
    ]
@@ -135,10 +135,10 @@
    "name": "confirmPassword",
    "id": "",
    "ph": "Confirm Password",
-   "txt": "",
+   "txt": "Ns7pQ2xLm9#Kd4sR",
    "r": [
     408,
-    861,
+    349,
     536,
     40
    ]
@@ -152,7 +152,7 @@
    "txt": "",
    "r": [
     910,
-    868,
+    356,
     26,
     26
    ]
@@ -166,7 +166,7 @@
    "txt": "Create Account",
    "r": [
     408,
-    1063,
+    551,
     536,
     54
    ]
@@ -180,7 +180,7 @@
    "txt": "Sign Up with Google",
    "r": [
     408,
-    1151,
+    639,
     536,
     48
    ]
@@ -194,7 +194,7 @@
    "txt": "Sign Up with Facebook",
    "r": [
     408,
-    1211,
+    699,
     536,
     48
    ]
@@ -211,6 +211,62 @@
     24,
     16,
     16
+   ]
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "",
+   "id": "",
+   "ph": "Find affordable domain name",
+   "txt": "",
+   "r": [
+    129,
+    8,
+    180,
+    40
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "SEARCH DOMAIN",
+   "r": [
+    309,
+    8,
+    137,
+    40
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "button",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "",
+   "r": [
+    1167,
+    17,
+    38,
+    22
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "button",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "",
+   "r": [
+    1213,
+    16,
+    24,
+    24
    ]
   },
   {
@@ -303,7 +359,7 @@
    "src": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Lfe4ecUAAAAAIxF5o-pwBxeh7Mx38GpggsY2gTF&co=aHR0cHM6Ly93d3cubmFtZXNpbG8uY29tOjQ0Mw..&hl=",
    "r": [
     524,
-    925,
+    413,
     304,
     78
    ]
@@ -312,7 +368,7 @@
    "src": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6Lfe4ecUAAAAAIxF5o-pwBxeh7Mx38GpggsY2gTF&bft=0dAIVhkDGgsQcrw",
    "r": [
     1,
-    -9999,
+    -10511,
     300,
     150
    ]
@@ -502,6 +558,62 @@
   {
    "t": "Start Shopping",
    "h": "/domain/search-domains"
+  },
+  {
+   "t": "Domain Name Search",
+   "h": "/domain/search-domains"
+  },
+  {
+   "t": "Transfer a Domain",
+   "h": "/domain/transfer-domains"
+  },
+  {
+   "t": "Marketplace",
+   "h": "/marketplace"
+  },
+  {
+   "t": "Backorder a Domain",
+   "h": "https://catch.club/auctions#NameSilo?utm_source=NameSilo"
+  },
+  {
+   "t": "Discount Program",
+   "h": "/discount-program"
+  },
+  {
+   "t": "Pricing",
+   "h": "/pricing"
+  },
+  {
+   "t": "WHOIS",
+   "h": "/whois"
+  },
+  {
+   "t": "New Promotions",
+   "h": "/discounts-and-promotions"
+  },
+  {
+   "t": "Hosting",
+   "h": "/hosting"
+  },
+  {
+   "t": "SSL Certificates",
+   "h": "/ssl"
+  },
+  {
+   "t": "Free Domain Privacy",
+   "h": "/support/v2/articles/domain-manager/whois-privacy"
+  },
+  {
+   "t": "Email Plans",
+   "h": "/email"
+  },
+  {
+   "t": "Titan Business Email",
+   "h": "/email/titan"
+  },
+  {
+   "t": "Google Business Email",
+   "h": "/email/google"
   }
  ],
  "tag": "start",
@@ -643,10 +755,25 @@
    "body": "{\"result\":\"success\",\"message\":null,\"data\":{\"flashes\":[],\"isChina\":false,\"captcha\":\"\",\"googleRecaptchaSiteKey\":\"6Lfe4ecUAAAAAIxF5o-pwBxeh7Mx38GpggsY2gTF\"}}",
    "ev": "net",
    "t": "17:08:15"
+  },
+  {
+   "m": "GET",
+   "s": 200,
+   "u": "https://www.namesilo.com/frontend/api/version",
+   "post": "",
+   "body": "{\"commit\":\"8198769b\",\"designMode\":\"legacy\"}",
+   "ev": "net",
+   "t": "17:15:50"
+  },
+  {
+   "seq": 2,
+   "res": "[('eval', \"['weilin2026', 'x8u6udqqe2@ooynib.com', 16]\"), ('fclick', 'ERR Frame.click: Timeout 8000ms exceeded.\\nCall log:\\n  - waiting for locator(\"#recaptcha-anchor\")\\n    - locator resolved to <span dir=\"ltr\" tabindex=\"0\" role=\"checkbox\" aria-checked=\"false\" id=\"recaptcha-a'), ('sleep', 6)]",
+   "ev": "cmds",
+   "t": "17:16:05"
   }
  ],
- "seq": 2,
- "shot": "shot_002.jpg",
- "cmd_seq": 1,
- "last_cmds": "[('eval', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36'), ('eval', 'ua-set'), ('goto', 'https://www.namesilo.com/sign-up'), ('sleep', 8)]"
+ "seq": 3,
+ "shot": "shot_003.jpg",
+ "cmd_seq": 2,
+ "last_cmds": "[('eval', \"['weilin2026', 'x8u6udqqe2@ooynib.com', 16]\"), ('fclick', 'ERR Frame.click: Timeout 8000ms exceeded.\\nCall log:\\n  - waiting for locator(\"#recaptcha-anchor\")\\n    - locator resolved to <span dir=\"ltr\" tabindex=\"0\" role=\"checkbox\" aria-checked=\"false\" id=\"recaptcha-a'), ('sleep', 6)]"
 }

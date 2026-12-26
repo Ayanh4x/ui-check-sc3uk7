@@ -323,25 +323,25 @@
    "job": "regery",
    "repo": "Ayanh4x/ui-check-sc3uk7",
    "ev": "start",
-   "t": "17:03:20"
+   "t": "17:03:24"
   },
   {
    "m": "POST",
    "s": 204,
-   "u": "01&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=974",
+   "u": "6&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1168",
    "post": "",
    "body": "",
    "ev": "net",
-   "t": "17:03:27"
+   "t": "17:03:32"
   },
   {
    "m": "POST",
    "s": 204,
-   "u": "98304602&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_ss=1&_ee=1&tfd=1092",
+   "u": "98304606&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_ss=1&_ee=1&tfd=1298",
    "post": "",
    "body": "",
    "ev": "net",
-   "t": "17:03:27"
+   "t": "17:03:32"
   }
  ],
  "seq": 1,

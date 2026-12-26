@@ -1,6 +1,5 @@
 name: ui-check
 on:
-  push:
   workflow_dispatch:
 permissions:
   contents: write

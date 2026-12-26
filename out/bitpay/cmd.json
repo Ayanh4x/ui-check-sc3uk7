@@ -1,1 +1,1 @@
-{"seq": 1, "cmds": [["click", 254, 338], ["sleep", 8]]}
+{"seq": 2, "cmds": [["feval", "challenges.cloudflare.com", "(document.body.innerText||\"\").slice(0,200)+\" || html=\"+document.documentElement.outerHTML.slice(0,300)"], ["sleep", 2]]}

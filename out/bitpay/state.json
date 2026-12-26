@@ -1,7 +1,7 @@
 {
  "url": "https://bitpay.com/authenticate/signup",
  "title": "Just a moment...",
- "text": "bitpay.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a701a87bfe585131\nPerformance and Security by Cloudflare\nPrivacy",
+ "text": "bitpay.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a701a8d22fcb1950\nPerformance and Security by Cloudflare\nPrivacy",
  "inputs": [],
  "iframes": [],
  "links": [
@@ -17,7 +17,7 @@
  "tag": "start",
  "frames_all": [
   "https://bitpay.com/authenticate/signup",
-  "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/070a7/0x4AAAAAAADnPIDROrmt1Wwj/ligh"
+  "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/1q2y2/0x4AAAAAAADnPIDROrmt1Wwj/ligh"
  ],
  "log": [
   {
@@ -61,8 +61,83 @@
    "body": "dE9MhmxRcXF2aHl0b5GLeGGcdZZ8p1t+n5x9aJCGfoaInqemjHO4mI28jXigiJ6Vg7OVtpyBobemmcycn8G8xM2w1LfYyKmUvLHYsZ3JudK4ncC6webju+zozMTny8rQ1Krdw8rY47ryyPrxyfDA9+z5veUB5eDI5APdBtoM5gTuC9HxBQPZENUWFO0W8+4eHCACIgH4IeEjCQ4qHCYQJybu9S4kBAgXKw4tPRIbORA1FhAmGwVITDUJRh86C05BPCVCNS04LEdMPVgWVUIwPVBNQDBTJjxBW0w8XF47cCxfbUp1aTN5O2tvVGh2YVJ8WHs/ZHxjR2ZIRFZ/Y2ZfT32Ga01vboNTb5B+m490WXqcf3ZhlpOVqoyAZ6CMnY2RomeBrYKZh5qzp6i4eJeNjZqavcDDncqCop7KhsakrM/Ik7DF06WSqKfO1LWau52hoLvG172ixbTHtrfM3t/hxK/grMLG+ML5tffqv9zgzgXSBdr5CgHf",
    "ev": "net",
    "t": "17:03:24"
+  },
+  {
+   "path": "out/bitpay/log.json",
+   "s": 409,
+   "d": "{\"message\":\"is at 9885b6dacc8f2e6077497e1f261dfe1ab7493f33 but expected f386f6e7beb019cb89fd256a3128f4f9973b0874\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file",
+   "ev": "gh_put_err",
+   "t": "17:03:29"
+  },
+  {
+   "tag": "start",
+   "seq": 1,
+   "ev": "pause_begin",
+   "t": "17:03:29"
+  },
+  {
+   "seq": 1,
+   "res": "[('click', 254, 338), ('sleep', 8)]",
+   "ev": "cmds",
+   "t": "17:03:38"
+  },
+  {
+   "m": "POST",
+   "s": 200,
+   "u": "IRCM8CmekH3Q/a701a8814a930926/Ciucsm_wkvkapNNONrTRqnaa4Fp9-yZP2FEY0CGovu9wxo2NZvURqE1BVYBx7FNeRvOAW3IIfl90yTNTzhb-rkqohMBp2vLL_8Cy0LLCxrEsIailCO0acbDv-snBIsm48w",
+   "post": "��{�E\"7�Ԍ���}þ��\u0006\u0015�/F|�y����\u00053y�>���f#�<��u�ɷhQ]\u000b\n*T\u0014p}�#�Os�5�����VvG�\u0007����\u0012�f(����\u0014C]A�#v���ĲF��k��\u0010�\r\u0006j,x�\f4,��4�\u001c\u0011�R�N\u0005F�\u0007��8��\u0011\u00104'r��\u0004\r�\u001fAlȮp��FjI�@�$Y�L�2�\u001f�\u0013\u0003\u0004\r���Z���g��v\u000ew�@>��=nɿJ柲<�]��ǯ�\u0012\u000b�mk(L9��\u0004'Hֳ���h�+ȍ����7J��ZU��B���+�\u0005���B��k\u0017(\u000bz�Y\u0000����\u0015\tJ�8KJ 0��R��\u0019N��\u0014w��\u0004�R��Zm7�]s`���\u0004�[\u000bȘ!",
+   "body": "",
+   "ev": "net",
+   "t": "17:03:38"
+  },
+  {
+   "m": "POST",
+   "s": 200,
+   "u": "OMDjHGhy0cVuruY/a701a87bfe585131/CvgqAUzRK_M1_dADF1PU0SvLpQ-NffcxnIyHGwJRYnwE4Eqzz-wL0vzP5Vxy6cFbBhWnyuQOB_-TnpycF0bvjDF6mY7S08TUAfV3T2Mf3nFYdrrAQkxOc-5bGDd5XRA",
+   "post": "�G�^����o��brȀ���� �.�k��D]�\\[�\u0006RM\u0002�L�\fRϽ\u001css��+C����R�܁4\u000e��\u0018��wh\u0018\"\r,�E��ȸ�C���\u0017]��!\u000f5B���Z�*���Y�<��\u0016U2vR�WE\u0010�-�ꣷ��x\u0001\u0005�4\n�\t֝\u0014ɀ2\u000f��Њh'�h�Q���P]\tb9M��$&7���\u0017��o\u0011\u0001��n��a��*�\u0000�o��1��'��p\u0018�,��~\u000e��`9/��md�\u001b���\u0005\u0010\u0019X�j\u0014+�bg�~�\u0011y�s�\u0018\u0000�fv~�\f\r���M��\u001c�Wѹ��it\t��9\u001ax��iA�\u0015\u0001E�不\r5UW\u0017���C���M�\fw\u0010\u0005&��K#��P(\u0002��\t\u0014\u001b���\b",
+   "body": "",
+   "ev": "net",
+   "t": "17:03:38"
+  },
+  {
+   "m": "POST",
+   "s": 200,
+   "u": "OMDjHGhy0cVuruY/a701a8d22fcb1950/CovwDlFesY1Hw8-xfs-pjGr-sMtva3IQwDZHoOytVCtSIC2we6VP5ZhPVq2u1QtcOId5QBj4Y_sqf6Pim0zM1No3X9l9Y12GA_Qj2knctl-W6Pl4iPc6Bj7ToqvlGP4",
+   "post": "ߪ��\u001f(\u0004aĒṀ\"�\"�?�9\u0007��:�I�D��������_J��&lB�t��\f�\u0006��N+�+#\u001c9��%;_��\u00020�4��C\b�\b�6�C�(�\u0007��rt�\u0013�r�+�wƗj}f:j^\u0014�hi��o�}ypN`�I���0�HI\u0004WR7�o< +����s�1W�P߻\r\u0002��ldR��j٠ 3>%-\u0002��`���ʢ{����y{.I<�[�dQ��\"\u0019ӯ�\u0000��s�a\t\u001e�\u00065\u0018p����\u001cނx\u00048!\t�v\u0005\u0010�\u000e\u0011_y��Hȍ՗�N�Q�B.lQ�\u001db�\u0001W�~��\u000e�:\r�\u0016/2������z�W\u0010V�I�l8��V�02��\u0000z0�\u000f̻����@���\u000f���A8�\u00130",
+   "body": "wJ+nyn7GoabHqoSQtZSyypHa0Kzd3bzZttnOnbW94KTfx9ze2N7nzeDL0PTK7rXwydaxuLW41vLsA/vPvQbiAd4E3tn6A+ML+fLR4tPq3uDs9/H28RUHFREaGh/98/YiKiAhKvQG++0cKQMINhMC8icTEQj0CTEYMBAxBD46QzQnQwY9KkAnCicdMB8zRg8uLFsWGi4rOxwyQ1YuP1ZlIUZpImU9XS5uR2NLdEVCaS5sREdtVVhqYFo6fURXdmd/ZlZrdmZof3BpXWB1aIVSV3R1cpZ+dYuadpx8gJZeXpKolJh7domHiKuwrrO1oZaWkrWKlY6xlo++rK22m4G4gZ6Ik6i1orvKrsHDlIzBqJewr7LSu7vR2J7Pwp21rsWmsbW367bfyKLt56XrwcnX47TVs8rZ+NvAz+7B++3vz9rcCOXl393MChENEN/25e7g0e/XBffsE/gNHRARIuD9BRjgJuMbKCgaKgz97Q0nNvgTLg77Mwg1",
+   "ev": "net",
+   "t": "17:03:38"
+  },
+  {
+   "m": "GET",
+   "s": 401,
+   "u": "vuZ8JQx7qIn20v7gIxhXZX_DeruGGbilh8LCb-gJE-jgHPsXJY_RAVOQnhEGaw3BURuYRikKwFXUA3HsSELMh610hSRErEuAQJH3azStyoY9hUscNGLY0wB7-hFJGs2e0UVhaJN7vB13qBqlWamYCPuYknwI2cUA",
+   "post": "",
+   "body": "",
+   "ev": "net",
+   "t": "17:03:38"
+  },
+  {
+   "m": "POST",
+   "s": 200,
+   "u": "IRCM8CmekH3Q/a701a8d459330926/CoSKl8h4QxZgXGKk0cIXgZCuV4FS7COxi_wqlb2RKCsGcY0PLxSh6rIkASluwXFJXAhTAKA6HT71RjBnWZ59LADMzHnAy88tIFJf7rYJrJs8SyHK_ZfpErerIYO2IhtKLA",
+   "post": "�g��O�f�(A�6B99l�T�9���\u0017ąGF/Av*���W�+=��|{>���<�i[2>\u001b\u0019�\u000e��\u001au:��k��͟���y\u0002\u0011P��(m�\u0000 \u0010�3��x\u0018�P��\u0011�u�涧�)*�����ܘ���\u0019�\u000b\u000f\\���%QU\u0005���1v�V�\"67��`j��B\u001a0�FGv�l\u0016?9R�+����B�\u0017E]�<v�\u001c�xD\u0002\u0005W=棾9C}\u00036�M���VR9�t�E�nZL�,\\P��.3t\f{\u0010���Es��\u0000�>S�?N\u000bk0�-�f�����m1�-��ސ�jl\u0019�\u0000��\u000fa�{wɿ\u0003Ĩov�S�\u001fE�\u0011����+\u0005�&�m\u0015$�p)j��KcQ�\u001f�����S0�\u000b�",
+   "body": "aohsZW5HZ19kbnBvcXSCimlkmnp1kWyVgnZzoJV1hIGKY4ZkgYWtZo2QnqZzkYGNmIeIsZ6Ij7p8wradpn+iuqGyo5eprLrCjazD1KyjpM2Vlc+lubzK0q+ZtrHm1ca+x7a1pL3qvM66y9PPr+Hr1/fX7rLY0PLM8fL6u871+fPX8uvUAPwGwuPfBPDS1AwMCO3pBv77/d3z8OEfEBAFISUJHwYm5yEFGv0QBh4ONy8b9zMzNzMyNCoaETsWOz0ZMhtNTDYpJUceR0kNPiNOJEJFLVNZGFZZHTFSM04xNV8nJF1DVkQoaDJBZTVeX2NvczRqM0Y4blBqbnt8cTl/f4dpfnZ2b4RJemdhi1ZQjYiCdH2UkXh1mFuXlFyOb5+fhH99pX+jpKuafY2ripCVsKyEibS8s7Kxqpa3vcOVuLGyqMeVjJ3Az7rOw83CzaTDwsal1d690cHKsbPZztKx4Lmk4OzW2LDn3d7V7Kyw7bbizLrX5srU",
+   "ev": "net",
+   "t": "17:03:38"
+  },
+  {
+   "m": "POST",
+   "s": 200,
+   "u": "IRCM8CmekH3Q/a701a8d459330926/CoSKl8h4QxZgXGKk0cIXgZCuV4FS7COxi_wqlb2RKCsGcY0PLxSh6rIkASluwXFJXAhTAKA6HT71RjBnWZ59LADMzHnAy88tIFJf7rYJrJs8SyHK_ZfpErerIYO2IhtKLA",
+   "post": "�g��O�f�(A�6B99l�T�9���\u0017ąGF/Av*���W�+=��|{>���<�i[2>\u001b\u0019�\u000e��\u001au:��k��͟���y\u0002\u0011P��(m�\u0000 \u0010�3��x\u0018�P��\u0011�u�涧�)*�����ܘ���\u0019�\u000b\u000f\\���%QU\u0005@\u001f�!�\u001c�m\u0000��\u0011_!r��\u000f�kldJ�q�NY�*�\n�>M�;\u0003�1�M����\u0004�B�\u0013����y,�3�i8\u0006�h3�x�)��{!l�W\u0010��E�\u0007 ��\u000b|�}\u000e��\\�\u0019m�4q\b�_V4s\u001bj\u0017�<�%{C���\b����/�\u0003�\u0016#b�\u001e��\u0011-��Iq#\u0016�i\u0004����B'���\r��\u0013�G=���S�e�V1W˹m\u0013�\u0006H\u0002�",
+   "body": "akVqfHleh4lRjmRPdm1Ti1eTjIyJZ4t0d450X4Z9dJx+lGWcmXyHopKSr6twq6WsebGkrKmUjLehmJR/tpXDxoS/ur7OrLi8h86kj7ae0syvspWy3J2b17qvz6TgsNLau5zayeG+vsLbvvTu0Ofn0+W4683Q9Mi6zdoE7vnv4d7lyAoOAwvg4RPRBg/P4wsYAwzkFvjq3t/92g/89/L0JxIeDSgI+gEwCyX8HggV9vEk9BkxGDA2ASAfLvocJRxJIAIpIysrQzsvIT8LMTc4WDs4HClJLjFRS1YgXztFNVFYbFdbSkpfXE5pTUhJMlVrTjVdXVNSU3ZadGR5UFl3hV5hhkxoaEuNf11QYIeQVpOXiouVXV5bWXWEdKFfYqmhd2mKqHqna2d7oG6lbK1yp4OKvJ6ZnJTCn5Z9nse2xZ++vrSVjKuno7yf0sKxtKbQuamXyqfT4bedt6K62tGmxuvkrKTP7bzezMPD0cr16/XDubzu09m5",
+   "ev": "net",
+   "t": "17:03:38"
   }
  ],
- "seq": 1,
- "shot": "shot_001.jpg"
+ "seq": 2,
+ "shot": "shot_002.jpg",
+ "cmd_seq": 1,
+ "last_cmds": "[('click', 254, 338), ('sleep', 8)]"
 }

@@ -1,7 +1,7 @@
 {
  "url": "https://regery.com/signup?returnUrl=/cart/preview",
  "title": "Sign Up & Sign In",
- "text": "DomainsSecurityToolsCompany\nUSDEN\nSign Up & Sign In\nSign Up\nHave an account?\n \nSign In\nEmail:Password:\nConfirm password:\nI have read and agree to the Terms of Service\nRegister an Account\n\nRegery specialists are a team of professionals dedicated to providing secure and convenient solutions for domain availability checks, SSL certificate acquisition and management, as well as domain registration and transfer. Contact us through any communication channel, and our team will gladly assist you in choosing and registering the right domains or SSL certificates for your website\n\nControl Panel\n\nUse of this Site is subject to express terms of use. By using the Site, you acknowledge that you agree to comply with the following Terms of Service\n\nDomains\nSearch\nBulk search\nRenew\nTransfer\nBulk Transfer\nWHOIS\nNS Lookup\nPrices\nSSL Brands\nSectigo\nGeoTrust\nRapidSSL\nSymantec\nThawte\nSSL Certificates\nFree\nSingle Domain\nMulti-Domain\nWildcard\nFor Individuals\nPersonal Site\nCommercial\nCorporate\nPartnership\nResellers\nAffiliates\nCompany\nAbout Us\nContacts\nKnowledge Base\nBlog\nReport Abuse\nCookies Policy\nRefund Policy\nPrivacy Policy\nDomain Data Disclosure Policy\nTerms of Service\nDomain Registration Agreement\n\nCopyright © 2026 Regery. All rights reserved.",
+ "text": "DomainsSecurityToolsCompany\nUSDEN\nSign Up & Sign In\nSign Up\nHave an account?\n \nSign In\nEmail:Password:\nStrong\nConfirm password:\nI have read and agree to the Terms of Service\nRegister an Account\n\nRegery specialists are a team of professionals dedicated to providing secure and convenient solutions for domain availability checks, SSL certificate acquisition and management, as well as domain registration and transfer. Contact us through any communication channel, and our team will gladly assist you in choosing and registering the right domains or SSL certificates for your website\n\nControl Panel\n\nUse of this Site is subject to express terms of use. By using the Site, you acknowledge that you agree to comply with the following Terms of Service\n\nDomains\nSearch\nBulk search\nRenew\nTransfer\nBulk Transfer\nWHOIS\nNS Lookup\nPrices\nSSL Brands\nSectigo\nGeoTrust\nRapidSSL\nSymantec\nThawte\nSSL Certificates\nFree\nSingle Domain\nMulti-Domain\nWildcard\nFor Individuals\nPersonal Site\nCommercial\nCorporate\nPartnership\nResellers\nAffiliates\nCompany\nAbout Us\nContacts\nKnowledge Base\nBlog\nReport Abuse\nCookies Policy\nRefund Policy\nPrivacy Policy\nDomain Data Disclosure Policy\nTerms of Service\nDomain Registration Agreement\n\nCopyright © 2026 Regery. All rights reserved.",
  "inputs": [
   {
    "tag": "INPUT",
@@ -9,10 +9,10 @@
    "name": "username",
    "id": "",
    "ph": "mail@example.com",
-   "txt": "",
+   "txt": "fsf2jrkz3a@gmeenramy.com",
    "r": [
     496,
-    374,
+    359,
     360,
     40
    ]
@@ -23,10 +23,10 @@
    "name": "password",
    "id": "",
    "ph": "",
-   "txt": "",
+   "txt": "Rg7pQ2xLm9#Kd4sR",
    "r": [
     496,
-    454,
+    439,
     360,
     40
    ]
@@ -37,10 +37,10 @@
    "name": "",
    "id": "",
    "ph": "",
-   "txt": "",
+   "txt": "Rg7pQ2xLm9#Kd4sR",
    "r": [
     496,
-    534,
+    549,
     360,
     40
    ]
@@ -54,7 +54,7 @@
    "txt": "on",
    "r": [
     509,
-    614,
+    629,
     0,
     0
    ]
@@ -68,7 +68,7 @@
    "txt": "Register an Account",
    "r": [
     496,
-    659,
+    674,
     360,
     40
    ]
@@ -79,7 +79,7 @@
    "src": "https://accounts.google.com/gsi/button?type=standard&shape=pill&theme=filled_blue&text=continue_with&size=large&logo_alignment=left&is_fedcm",
    "r": [
     561,
-    713,
+    728,
     229,
     44
    ]
@@ -337,37 +337,46 @@
    "job": "regery",
    "repo": "Ayanh4x/ui-check-sc3uk7",
    "ev": "start",
-   "t": "17:03:24"
+   "t": "17:01:52"
   },
   {
    "m": "POST",
    "s": 204,
-   "u": "6&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1168",
+   "u": "14&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=881",
    "post": "",
    "body": "",
    "ev": "net",
-   "t": "17:03:32"
+   "t": "17:02:00"
   },
   {
    "m": "POST",
    "s": 204,
-   "u": "98304606&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_ss=1&_ee=1&tfd=1298",
+   "u": "798304514&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_ss=1&_ee=1&tfd=978",
    "post": "",
    "body": "",
    "ev": "net",
-   "t": "17:03:32"
+   "t": "17:02:00"
   },
   {
    "tag": "start",
    "seq": 1,
    "ev": "pause_begin",
-   "t": "17:03:36"
+   "t": "17:02:03"
+  },
+  {
+   "m": "POST",
+   "s": 200,
+   "u": "https://play.google.com/log?format=json&hasfast=true&authuser=0",
+   "post": "[[1,null,null,null,null,null,null,null,null,null,[null,null,null,null,\"en\",null,null,null,[[[\"Chromium\",\"161\"],[\"Not;A=Brand\",\"24\"]],0,\"Linux\",\"\",\"x86\",\"\",\"161.0.8219.4\"],[4,0]]],1112,[[1798304514525,null,null,null,null,null,null,\"[\\\"vYti42-0YXapEDBBQ6VP9UAqKlgnaFE_MOGp0KKyfkw\\\",12,0,null,\\\"27479541",
+   "body": "[\"-1\",null,[[[\"ANDROID_BACKUP\",0],[\"BATTERY_STATS\",0],[\"SMART_SETUP\",0],[\"TRON\",0]],-3334737594024971225],[],{\"175237375\":[10000]}]",
+   "ev": "net",
+   "t": "17:02:50"
   },
   {
    "seq": 1,
    "res": "[('click', 780, 333), ('sleep', 4)]",
    "ev": "cmds",
-   "t": "17:03:41"
+   "t": "17:02:55"
   },
   {
    "m": "GET",
@@ -376,7 +385,7 @@
    "post": "",
    "body": "{\"hash\":\"c2f6cea3608ac2b73b2a184efc9d63e3019f7b6c\",\"lookupHash\":-1204472184,\"locale\":\"En\",\"localeStr\":\"en\",\"userSecurity\":{\"pwnedPassword\":{\"warningHtml\":\"This password was found in a <b><a href=\\\"https://haveibeenpwned.com/Passwords\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">known data breach</a></b>. Attackers try leaked passwords first, so using it puts your account at much higher risk. The check uses the k-Anonymity API: only a small fragment of the password hash is used for verificatio",
    "ev": "net",
-   "t": "17:03:41"
+   "t": "17:02:55"
   },
   {
    "m": "GET",
@@ -385,20 +394,38 @@
    "post": "",
    "body": "{\"hash\":\"c2f6cea3608ac2b73b2a184efc9d63e3019f7b6c\",\"lookupHash\":-1204472184,\"locale\":\"En\",\"localeStr\":\"en\",\"userSecurity\":{\"passwordComplexity\":{\"levels\":{\"level0\":\"Weak\",\"level1\":\"Fair\",\"level2\":\"Good\",\"level3\":\"Strong\"}}}}",
    "ev": "net",
-   "t": "17:03:41"
+   "t": "17:02:55"
   },
   {
-   "m": "POST",
-   "s": 200,
-   "u": "https://play.google.com/log?format=json&hasfast=true&authuser=0",
-   "post": "[[1,null,null,null,null,null,null,null,null,null,[null,null,null,null,\"en\",null,null,null,[[[\"Chromium\",\"161\"],[\"Not;A=Brand\",\"24\"]],0,\"Linux\",\"\",\"x86\",\"\",\"161.0.8219.4\"],[4,0]]],1112,[[1798304606934,null,null,null,null,null,null,\"[\\\"sa683Mv9t7_ukbE7fEzBXVLSlK9qsBPDgq24fBm6_pI\\\",12,0,null,\\\"27479541",
-   "body": "[\"-1\",null,[[[\"ANDROID_BACKUP\",0],[\"BATTERY_STATS\",0],[\"SMART_SETUP\",0],[\"TRON\",0]],-3334737594024971225],[],{\"175237375\":[10000]}]",
-   "ev": "net",
-   "t": "17:03:41"
+   "path": "out/regery/shot_002.jpg",
+   "s": 409,
+   "d": "{\"message\":\"is at b77521c4e050aa162d70c3d33b1866b37f53869c but expected 0905efc7055e97bf17b8689e15eb039f22230186\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file",
+   "ev": "gh_put_err",
+   "t": "17:02:57"
+  },
+  {
+   "path": "out/regery/state.json",
+   "s": 409,
+   "d": "{\"message\":\"is at db319c5b0c485191e4cd63bac60cec6a49dd735e but expected b77521c4e050aa162d70c3d33b1866b37f53869c\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file",
+   "ev": "gh_put_err",
+   "t": "17:02:58"
+  },
+  {
+   "path": "out/regery/log.json",
+   "s": 409,
+   "d": "{\"message\":\"is at 9889eb6a9be1bde1aeac163d53c3e5c6f8744bfd but expected db319c5b0c485191e4cd63bac60cec6a49dd735e\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file",
+   "ev": "gh_put_err",
+   "t": "17:02:59"
+  },
+  {
+   "seq": 2,
+   "res": "[('eval', '{\"email\":\"username\",\"pwds\":2,\"cbs\":1}'), ('sleep', 2)]",
+   "ev": "cmds",
+   "t": "17:05:29"
   }
  ],
- "seq": 2,
- "shot": "shot_002.jpg",
- "cmd_seq": 1,
- "last_cmds": "[('click', 780, 333), ('sleep', 4)]"
+ "seq": 3,
+ "shot": "shot_003.jpg",
+ "cmd_seq": 2,
+ "last_cmds": "[('eval', '{\"email\":\"username\",\"pwds\":2,\"cbs\":1}'), ('sleep', 2)]"
 }

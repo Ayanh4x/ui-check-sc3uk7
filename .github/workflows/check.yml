@@ -25,6 +25,7 @@ jobs:
       - name: run
         env:
           JOB: ${{ matrix.job }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p shots/${{ matrix.job }}
           xvfb-run -a -s "-screen 0 1366x900x24" python script.py

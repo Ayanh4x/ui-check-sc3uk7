@@ -336,15 +336,6 @@
   {
    "m": "POST",
    "s": 204,
-   "u": "14&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=881",
-   "post": "",
-   "body": "",
-   "ev": "net",
-   "t": "17:02:00"
-  },
-  {
-   "m": "POST",
-   "s": 204,
    "u": "798304514&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_ss=1&_ee=1&tfd=978",
    "post": "",
    "body": "",
@@ -489,10 +480,16 @@
    "d": "{\"message\":\"is at 1d68d8089433ee114c1612267b4c3a745aec578e but expected 573ff943a11c780d68583d579c96556bdc46d08a\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file",
    "ev": "gh_put_err",
    "t": "17:16:00"
+  },
+  {
+   "seq": 5,
+   "res": "[('eval', '{\"ts\":\"object\",\"hasTs\":false,\"ins\":[\"username=fsf2jrkz3a@gmeenramy.com\",\"password=Rg7pQ2xLm9#Kd4sR\",\"=Rg7pQ2xLm9#Kd4sR\",\"=on\"]}'), ('sleep', 2)]",
+   "ev": "cmds",
+   "t": "17:18:17"
   }
  ],
- "seq": 5,
- "shot": "shot_005.jpg",
- "cmd_seq": 4,
- "last_cmds": "[('feval', 'ERR Frame.evaluate: Target page, context or browser has been closed'), ('eval', ''), ('sleep', 3)]"
+ "seq": 6,
+ "shot": "shot_006.jpg",
+ "cmd_seq": 5,
+ "last_cmds": "[('eval', '{\"ts\":\"object\",\"hasTs\":false,\"ins\":[\"username=fsf2jrkz3a@gmeenramy.com\",\"password=Rg7pQ2xLm9#Kd4sR\",\"=Rg7pQ2xLm9#Kd4sR\",\"=on\"]}'), ('sleep', 2)]"
 }

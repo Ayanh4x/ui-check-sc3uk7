@@ -1,0 +1,349 @@
+{
+ "url": "https://regery.com/signup?returnUrl=/cart/preview",
+ "title": "Sign Up & Sign In",
+ "text": "DomainsSecurityToolsCompany\nUSDEN\nSign Up & Sign In\nSign In\nDon't have an account?\n \nRegister an Account\nEmail:Password:\nSign In\nReset password\nSign in with a passkey\n\nRegery specialists are a team of professionals dedicated to providing secure and convenient solutions for domain availability checks, SSL certificate acquisition and management, as well as domain registration and transfer. Contact us through any communication channel, and our team will gladly assist you in choosing and registering the right domains or SSL certificates for your website\n\nControl Panel\n\nUse of this Site is subject to express terms of use. By using the Site, you acknowledge that you agree to comply with the following Terms of Service\n\nDomains\nSearch\nBulk search\nRenew\nTransfer\nBulk Transfer\nWHOIS\nNS Lookup\nPrices\nSSL Brands\nSectigo\nGeoTrust\nRapidSSL\nSymantec\nThawte\nSSL Certificates\nFree\nSingle Domain\nMulti-Domain\nWildcard\nFor Individuals\nPersonal Site\nCommercial\nCorporate\nPartnership\nResellers\nAffiliates\nCompany\nAbout Us\nContacts\nKnowledge Base\nBlog\nReport Abuse\nCookies Policy\nRefund Policy\nPrivacy Policy\nDomain Data Disclosure Policy\nTerms of Service\nDomain Registration Agreement\n\nCopyright © 2026 Regery. All rights reserved.",
+ "inputs": [
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "username",
+   "id": "",
+   "ph": "mail@example.com",
+   "txt": "",
+   "r": [
+    496,
+    393,
+    360,
+    40
+   ]
+  },
+  {
+   "tag": "INPUT",
+   "type": "password",
+   "name": "password",
+   "id": "",
+   "ph": "",
+   "txt": "",
+   "r": [
+    496,
+    473,
+    360,
+    40
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "Sign In",
+   "r": [
+    496,
+    529,
+    360,
+    40
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "button",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "Sign in with a passkey",
+   "r": [
+    496,
+    641,
+    360,
+    40
+   ]
+  }
+ ],
+ "iframes": [
+  {
+   "src": "https://accounts.google.com/gsi/button?type=standard&shape=pill&theme=filled_blue&text=continue_with&size=large&logo_alignment=left&is_fedcm",
+   "r": [
+    561,
+    695,
+    229,
+    44
+   ]
+  }
+ ],
+ "links": [
+  {
+   "t": "",
+   "h": "https://regery.com"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/regery.png"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/search"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/bulksearch"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/registration"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/renew"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/transfer"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/transfer-bulk"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/follow"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/auto-purchase"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/prices"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/zone"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/brands/all-domain-certificates"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/brands/comodo"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/brands/geotrust"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/brands/rapidssl"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/brands/symantec"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/brands/thawte"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/brands/regery"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/types/free-certificates"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/types/domain-validation"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/types/business-validation"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/types/extended-validation"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/types/singledomain"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/types/multidomain"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/types/wildcard"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/types/ip-address-protection"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/purpose/for-individuals"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/purpose/for-personal-website"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/purpose/for-commercial-website"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/domain-ssl-certificates/purpose/for-corporate-website"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/whois"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/nslookup"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/tools/punycode-decoder"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/domains/tools/domain-generator"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/ssl-tools/csr-generator"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/ssl-tools/csr-decoder"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/ssl-tools/certificate-checker"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/ssl-tools/certificate-decoder"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/security/ssl-tools/self-signed-certificate-generator"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/partnership/resell-domains"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/partnership/affiliate-program"
+  },
+  {
+   "t": "",
+   "h": "https://support.regery.com"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/blog"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/docs/contacts"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/report-abuse"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/signup?returnUrl=/cart/preview"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/es/signup?returnUrl=/cart/preview"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/pt/signup?returnUrl=/cart/preview"
+  },
+  {
+   "t": "",
+   "h": "https://regery.com/zh/signup?returnUrl=/cart/preview"
+  },
+  {
+   "t": "",
+   "h": "https://regery.ua/signup?returnUrl=/cart/preview"
+  },
+  {
+   "t": "Register an Account",
+   "h": "#"
+  },
+  {
+   "t": "Reset password",
+   "h": "/passwordresetrequest"
+  },
+  {
+   "t": "Control Panel",
+   "h": "https://regery.com/control"
+  },
+  {
+   "t": "Terms of Service",
+   "h": "https://regery.com/docs/terms-of-service"
+  },
+  {
+   "t": "Domains",
+   "h": "https://regery.com/domains/zone"
+  },
+  {
+   "t": "Search",
+   "h": "https://regery.com/domains/search"
+  },
+  {
+   "t": "Bulk search",
+   "h": "https://regery.com/bulksearch"
+  },
+  {
+   "t": "Renew",
+   "h": "https://regery.com/domains/renew"
+  }
+ ],
+ "tag": "start",
+ "frames_all": [
+  "https://regery.com/signup?returnUrl=/cart/preview",
+  "https://accounts.google.com/gsi/button?type=standard&shape=pill&theme=filled_blue&text=continue_with&size=large&logo_ali"
+ ],
+ "log": [
+  {
+   "job": "regery",
+   "repo": "Ayanh4x/ui-check-sc3uk7",
+   "ev": "start",
+   "t": "17:01:52"
+  },
+  {
+   "m": "POST",
+   "s": 204,
+   "u": "14&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=881",
+   "post": "",
+   "body": "",
+   "ev": "net",
+   "t": "17:02:00"
+  },
+  {
+   "m": "POST",
+   "s": 204,
+   "u": "798304514&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_ss=1&_ee=1&tfd=978",
+   "post": "",
+   "body": "",
+   "ev": "net",
+   "t": "17:02:00"
+  }
+ ],
+ "seq": 1,
+ "shot": "shot_001.jpg"
+}

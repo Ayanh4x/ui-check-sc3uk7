@@ -1,1 +1,1 @@
-{"seq": 3, "cmds": [["click", 676, 694], ["sleep", 7]]}
+{"seq": 4, "cmds": [["feval", "challenges.cloudflare.com", "(document.body.innerText||\"\").slice(0,150)+\" | inputs=\"+document.querySelectorAll(\"input\").length+\" | html=\"+(document.body.innerHTML||\"\").slice(0,200)"], ["eval", "(document.querySelector(\"input[name=cf-turnstile-response]\")||{}).value||\"\" "], ["sleep", 3]]}

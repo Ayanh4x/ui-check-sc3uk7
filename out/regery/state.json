@@ -1,7 +1,7 @@
 {
  "url": "https://regery.com/signup?returnUrl=/cart/preview",
  "title": "Sign Up & Sign In",
- "text": "DomainsSecurityToolsCompany\nUSDEN\nSign Up & Sign In\nSign Up\nHave an account?\n \nSign In\nEmail:Password:\nStrong\nConfirm password:\nI have read and agree to the Terms of Service\nRegister an Account\n\nRegery specialists are a team of professionals dedicated to providing secure and convenient solutions for domain availability checks, SSL certificate acquisition and management, as well as domain registration and transfer. Contact us through any communication channel, and our team will gladly assist you in choosing and registering the right domains or SSL certificates for your website\n\nControl Panel\n\nUse of this Site is subject to express terms of use. By using the Site, you acknowledge that you agree to comply with the following Terms of Service\n\nDomains\nSearch\nBulk search\nRenew\nTransfer\nBulk Transfer\nWHOIS\nNS Lookup\nPrices\nSSL Brands\nSectigo\nGeoTrust\nRapidSSL\nSymantec\nThawte\nSSL Certificates\nFree\nSingle Domain\nMulti-Domain\nWildcard\nFor Individuals\nPersonal Site\nCommercial\nCorporate\nPartnership\nResellers\nAffiliates\nCompany\nAbout Us\nContacts\nKnowledge Base\nBlog\nReport Abuse\nCookies Policy\nRefund Policy\nPrivacy Policy\nDomain Data Disclosure Policy\nTerms of Service\nDomain Registration Agreement\n\nCopyright © 2026 Regery. All rights reserved.\n\nPerforming security verification\n\n\nPlease complete one additional step to proceed\n\nCancel operation",
+ "text": "DomainsSecurityToolsCompany\nUSDEN\nSign Up & Sign In\nSign Up\nHave an account?\n \nSign In\nEmail:Password:\nStrong\nConfirm password:\nI have read and agree to the Terms of Service\nRegister an Account\n\nRegery specialists are a team of professionals dedicated to providing secure and convenient solutions for domain availability checks, SSL certificate acquisition and management, as well as domain registration and transfer. Contact us through any communication channel, and our team will gladly assist you in choosing and registering the right domains or SSL certificates for your website\n\nControl Panel\n\nUse of this Site is subject to express terms of use. By using the Site, you acknowledge that you agree to comply with the following Terms of Service\n\nDomains\nSearch\nBulk search\nRenew\nTransfer\nBulk Transfer\nWHOIS\nNS Lookup\nPrices\nSSL Brands\nSectigo\nGeoTrust\nRapidSSL\nSymantec\nThawte\nSSL Certificates\nFree\nSingle Domain\nMulti-Domain\nWildcard\nFor Individuals\nPersonal Site\nCommercial\nCorporate\nPartnership\nResellers\nAffiliates\nCompany\nAbout Us\nContacts\nKnowledge Base\nBlog\nReport Abuse\nCookies Policy\nRefund Policy\nPrivacy Policy\nDomain Data Disclosure Policy\nTerms of Service\nDomain Registration Agreement\n\nCopyright © 2026 Regery. All rights reserved.",
  "inputs": [
   {
    "tag": "INPUT",
@@ -11,7 +11,7 @@
    "ph": "mail@example.com",
    "txt": "fsf2jrkz3a@gmeenramy.com",
    "r": [
-    503,
+    496,
     359,
     360,
     40
@@ -25,7 +25,7 @@
    "ph": "",
    "txt": "Rg7pQ2xLm9#Kd4sR",
    "r": [
-    503,
+    496,
     439,
     360,
     40
@@ -39,7 +39,7 @@
    "ph": "",
    "txt": "Rg7pQ2xLm9#Kd4sR",
    "r": [
-    503,
+    496,
     549,
     360,
     40
@@ -53,7 +53,7 @@
    "ph": "",
    "txt": "on",
    "r": [
-    516,
+    509,
     629,
     0,
     0
@@ -67,24 +67,10 @@
    "ph": "",
    "txt": "Register an Account",
    "r": [
-    503,
+    496,
     674,
     360,
     40
-   ]
-  },
-  {
-   "tag": "BUTTON",
-   "type": "submit",
-   "name": "",
-   "id": "",
-   "ph": "",
-   "txt": "Cancel operation",
-   "r": [
-    773,
-    539,
-    144,
-    30
    ]
   }
  ],
@@ -92,7 +78,7 @@
   {
    "src": "https://accounts.google.com/gsi/button?type=standard&shape=pill&theme=filled_blue&text=continue_with&size=large&logo_alignment=left&is_fedcm",
    "r": [
-    569,
+    561,
     728,
     229,
     44
@@ -344,16 +330,9 @@
  "tag": "start",
  "frames_all": [
   "https://regery.com/signup?returnUrl=/cart/preview",
-  "https://accounts.google.com/gsi/button?type=standard&shape=pill&theme=filled_blue&text=continue_with&size=large&logo_ali",
-  "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/3ugma/0x4AAAAAADv9rIexVr_bjXll/auto"
+  "https://accounts.google.com/gsi/button?type=standard&shape=pill&theme=filled_blue&text=continue_with&size=large&logo_ali"
  ],
  "log": [
-  {
-   "job": "regery",
-   "repo": "Ayanh4x/ui-check-sc3uk7",
-   "ev": "start",
-   "t": "17:01:52"
-  },
   {
    "m": "POST",
    "s": 204,
@@ -497,10 +476,23 @@
    "body": "p8V6h56Zp8imwayLztSdx9ajqbfVmdbbrL7d1d7krdS7z7qnvrnH1cbl7cbu9L3ptunGt87Q2fS1+PoAwL0B/AMJ09nkwt7L4uYM4xQLEusV9eYR0dXx3Oby3936I+3++vr85AwmJA4XJQggHiwKLCIoExD4HQcKEzga/SQiNA8vMR1ERgwmFkJEHiMqVQ41KTgZTDAtJVRUV1MdOFZlOD45OSZeSE1nRmdgSExBLktsVEZKa1Z0WnFdPlZ0dWGBXYlaa2RseIJsSIuTg0+EXm+Kk49vaXppen5/inykpJB6nH58fmV1aIWjoKKHlZ5/c7ivoqS0lHSPgKGdmozDwrPIh8nLn6Wbyp68ndDQ0YjFtdKjlLaX0r+rns+itqPl4N/H5cfl3ams69Dkz8neycHI8O/nxMewtd24Auu7v9kFutgHDMrk380O5NsA3AwBAvEHBg4HFADq6d7+8QPh+h3oBycW7AfkIC0b8SwLDf4rCPMwFPr5",
    "ev": "net",
    "t": "17:08:08"
+  },
+  {
+   "seq": 4,
+   "res": "[('feval', 'ERR Frame.evaluate: Target page, context or browser has been closed'), ('eval', ''), ('sleep', 3)]",
+   "ev": "cmds",
+   "t": "17:15:59"
+  },
+  {
+   "path": "out/regery/shot_005.jpg",
+   "s": 409,
+   "d": "{\"message\":\"is at 1d68d8089433ee114c1612267b4c3a745aec578e but expected 573ff943a11c780d68583d579c96556bdc46d08a\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file",
+   "ev": "gh_put_err",
+   "t": "17:16:00"
   }
  ],
- "seq": 4,
- "shot": "shot_004.jpg",
- "cmd_seq": 3,
- "last_cmds": "[('click', 676, 694), ('sleep', 7)]"
+ "seq": 5,
+ "shot": "shot_005.jpg",
+ "cmd_seq": 4,
+ "last_cmds": "[('feval', 'ERR Frame.evaluate: Target page, context or browser has been closed'), ('eval', ''), ('sleep', 3)]"
 }
